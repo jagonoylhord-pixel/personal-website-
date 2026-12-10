@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>My Class Schedule</title>
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff0f5;
+    margin: 0;
+    padding: 20px;
+}
+
+.container {
+    max-width: 950px;
+    margin: auto;
+    background-color: white;
+    padding: 20px;
+    border: 2px solid pink;
+}
+
+h1 {
+    text-align: center;
+    color: #d45b91;
+    font-size: 27px;
+}
+
+.table-wrapper {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    min-width: 650px;
+    border-collapse: collapse;
+    text-align: center;
+}
+
+th {
+    background-color: #e9a6c5;
+    color: white;
+    padding: 12px;
+}
+
+td {
+    padding: 12px 8px;
+    border: 1px solid #e8c4d5;
+    font-size: 13px;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #fff0f5;
+}
+
+td:first-child {
+    font-weight: bold;
+    color: #b34d80;
+}
+
+.subject {
+    font-weight: bold;
+}
+
+.mapeh { color: #d45b91; }
+.filipino { color: #c47a35; }
+.science { color: #38875b; }
+.english { color: #4778b8; }
+.math { color: #b28a20; }
+.recess { color: gray; }
+.tle { color: purple; }
+.ap { color: #c65b52; }
+.values { color: #b44b9c; }
+
+@media screen and (max-width: 600px) {
+    .container {
+        padding: 10px;
+    }
+
+    h1 {
+        font-size: 22px;
+    }
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>CLASS SCHEDULE</h1>
+
+<div class="table-wrapper">
+<table>
+
+<thead>
+<tr>
+    <th>TIME</th>
+    <th>MONDAY</th>
+    <th>TUESDAY</th>
+    <th>WEDNESDAY</th>
+    <th>THURSDAY</th>
+    <th>FRIDAY</th>
+</tr>
+</thead>
+
+<tbody>
+
+<tr>
+    <td>6:00 to 6:45AM</td>
+    <td class="subject mapeh">MAPEH</td>
+    <td class="subject mapeh">MAPEH</td>
+    <td class="subject mapeh">MAPEH</td>
+    <td class="subject mapeh">MAPEH</td>
+    <td class="subject mapeh">MAPEH</td>
+</tr>
+
+<tr>
+    <td>6:45 to 7:30AM</td>
+    <td class="subject filipino">FILIPINO</td>
+    <td class="subject filipino">FILIPINO</td>
+    <td class="subject filipino">FILIPINO</td>
+    <td class="subject filipino">FILIPINO</td>
+    <td class="subject filipino">FILIPINO</td>
+</tr>
+
+<tr>
+    <td>7:30 to 8:15AM</td>
+    <td class="subject science">SCIENCE</td>
+    <td class="subject science">SCIENCE</td>
+    <td class="subject science">SCIENCE</td>
+    <td class="subject science">SCIENCE</td>
+    <td class="subject science">SCIENCE</td>
+</tr>
+
+<tr>
+    <td>8:15 to 9:00AM</td>
+    <td class="subject english">ENGLISH</td>
+    <td class="subject english">ENGLISH</td>
+    <td class="subject english">ENGLISH</td>
+    <td class="subject english">ENGLISH</td>
+    <td class="subject english">ENGLISH</td>
+</tr>
+
+<tr>
+    <td>9:00 to 9:45AM</td>
+    <td class="subject math">MATH</td>
+    <td class="subject math">MATH</td>
+    <td class="subject math">MATH</td>
+    <td class="subject math">MATH</td>
+    <td class="subject math">MATH</td>
+</tr>
+
+<tr>
+    <td>9:45 to 10:05AM</td>
+    <td class="subject recess">RECESS</td>
+    <td class="subject recess">RECESS</td>
+    <td class="subject recess">RECESS</td>
+    <td class="subject recess">RECESS</td>
+    <td class="subject recess">RECESS</td>
+</tr>
+
+<tr>
+    <td>10:05 to 10:50AM</td>
+    <td class="subject tle">TLE</td>
+    <td class="subject tle">TLE</td>
+    <td class="subject tle">TLE</td>
+    <td class="subject tle">TLE</td>
+    <td class="subject tle">TLE</td>
+</tr>
+
+<tr>
+    <td>10:50 to 11:35AM</td>
+    <td class="subject ap">AP</td>
+    <td class="subject ap">AP</td>
+    <td class="subject ap">AP</td>
+    <td class="subject ap">AP</td>
+    <td class="subject ap">AP</td>
+</tr>
+
+<tr>
+    <td>11:35 to 12:20PM</td>
+    <td class="subject values">VALUES</td>
+    <td class="subject values">VALUES</td>
+    <td class="subject values">VALUES</td>
+    <td class="subject values">VALUES</td>
+    <td class="subject values">VALUES</td>
+</tr>
+
+</tbody>
+</table>
+</div>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,57 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>My Animation</title>
+
+<style>
+body {
+    background-color: lightblue;
+    text-align: center;
+}
+
+div {
+    width: 150px;
+    height: 150px;
+    background-color: red;
+    animation-name: juan;
+    animation-duration: 4s;
+    animation-iteration-count: infinite;
+}
+
+@keyframes juan {
+    from {
+        background-color: red;
+    }
+    to {
+        background-color: yellow;
+        transform: rotate(180deg);
+    }
+}
+</style>
+</head>
+
+<body>
+
+<br><br>
+
+<div></div>
+
+<br>
+
+<marquee>GLAIZA JAGONOY</marquee>
+
+<marquee direction="right">
+SDIHS 
+</marquee>
+
+<marquee direction="up" height="100">
+PULAG
+</marquee>
+
+<marquee direction="down" height="100">
+PULAG
+</marquee>
+
+</body>
+</html>

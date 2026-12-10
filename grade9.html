@@ -1,0 +1,439 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Our Learning Journey</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 5px;
+    font-family: Arial, sans-serif;
+    background: white;
+    color: #493541;
+}
+
+/* HEADER */
+header {
+    height: 55px;
+    background: #d98da9;
+    color: white;
+    text-align: center;
+    padding: 8px;
+}
+
+header h1 {
+    font-size: 17px;
+    margin: 0 0 3px;
+}
+
+header p {
+    font-size: 10px;
+    margin: 2px;
+}
+
+/* NAVIGATION */
+.topnav {
+    display: flex;
+    flex-wrap: wrap;
+    background: #f5c2d2;
+    min-height: 29px;
+}
+
+.topnav > a,
+.dropbtn {
+    padding: 8px 11px;
+    color: #633d4c;
+    text-decoration: none;
+    font-size: 11px;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    font-family: Arial, sans-serif;
+}
+
+.topnav > a:hover,
+.topnav > a.active,
+.dropbtn:hover,
+.dropdown.open .dropbtn {
+    background: #e8a9bd;
+}
+
+/* DROPDOWN */
+.dropdown {
+    position: relative;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 130px;
+    max-height: 60vh;
+    overflow-y: auto;
+    background: #f5c2d2;
+    z-index: 10;
+}
+
+.dropdown-content a {
+    display: block;
+    padding: 8px 10px;
+    font-size: 11px;
+    color: #633d4c;
+    text-decoration: none;
+    border-bottom: 1px solid #e8a9bd;
+}
+
+.dropdown-content a:hover {
+    background: #e8a9bd;
+}
+
+.dropdown.open .dropdown-content {
+    display: block;
+}
+
+/* MAIN LAYOUT */
+.container {
+    display: flex;
+    min-height: 235px;
+    background: #e9e9e9;
+}
+
+/* SIDEBAR */
+.sidebar {
+    width: 130px;
+    min-width: 130px;
+    padding: 12px;
+    background: #e9e9e9;
+}
+
+.sidebar h3 {
+    font-size: 13px;
+    margin: 0 0 10px;
+    color: #633d4c;
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    background: #f5c2d2;
+}
+
+.sidebar li {
+    margin: 0;
+}
+
+.sidebar button {
+    width: 100%;
+    text-align: left;
+    padding: 10px 7px;
+    border: none;
+    background: transparent;
+    color: #553746;
+    font-size: 11px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.sidebar button:hover,
+.sidebar button.active {
+    background: #e8a9bd;
+}
+
+/* MAIN CONTENT */
+main {
+    flex: 1;
+    min-width: 0;
+    background: white;
+    padding: 15px;
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+main h2 {
+    font-size: 17px;
+    margin: 8px 0;
+    color: #493541;
+}
+
+main h3 {
+    font-size: 14px;
+    color: #a95073;
+}
+
+main p {
+    margin: 8px 0;
+}
+
+main li {
+    margin-bottom: 5px;
+}
+
+main a {
+    color: #a95073;
+}
+
+/* FOOTER */
+footer {
+    height: 55px;
+    background: #d98da9;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    font-size: 11px;
+}
+
+footer p {
+    margin: 3px;
+}
+
+/* MOBILE */
+@media (max-width: 350px) {
+    .sidebar {
+        width: 110px;
+        min-width: 110px;
+        padding: 9px;
+    }
+
+    .topnav > a,
+    .dropbtn {
+        padding: 8px;
+    }
+
+    main {
+        padding: 10px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+    <h1>OUR LEARNING JOURNEY</h1>
+    <p>Santo Domingo Integrated High School</p>
+</header>
+
+<!-- NAVIGATION BAR -->
+<nav class="topnav">
+
+    <a href="#" class="active"
+    onclick="showPage('home',this); closeDropdowns(); return false;">
+        Home
+    </a>
+
+    <!-- TERM 1 -->
+    <div class="dropdown">
+        <button class="dropbtn" onclick="toggleDropdown(this)">
+            Term 1 ▾
+        </button>
+
+        <div class="dropdown-content">
+            <a href="#" onclick="showPage('activity1'); closeDropdowns(); return false;">Activity 1</a>
+            <a href="#" onclick="showPage('activity2'); closeDropdowns(); return false;">Activity 2</a>
+        </div>
+    </div>
+
+    <!-- TERM 2 -->
+    <div class="dropdown">
+        <button class="dropbtn" onclick="toggleDropdown(this)">
+            Term 2 ▾
+        </button>
+
+        <div class="dropdown-content">
+            <a href="ACTIVITY 1core values.html" target="_blank">Activity 1</a>
+            <a href="activity 2 .html" target="_blank">Activity 2</a>
+            <a href="IMAGE activity 3.html" target="_blank">Activity 3</a>
+            <a href="activity 4.html" target="_blank">Activity 4</a>
+            <a href="ACTIVITY 5 and 6 link.html" target="_blank">Activity 5</a>
+            <a href="ACTIVITY 5 and 6 link.html" target="_blank">Activity 6</a>
+            <a href="activity 7 list.html" target="_blank">Activity 7</a>
+            <a href="activity8.html" target="_blank">Activity 8</a>
+            <a href="alignment  Activity 9 copy.html" target="_blank">Activity 9</a>
+            <a href="hah.html" target="_blank">Activity 10</a>
+            <a href="Transition.html" target="_blank">Activity 11</a>
+        </div>
+    </div>
+
+    <!-- TERM 3 -->
+    <a href="#" onclick="showPage('term3',this); closeDropdowns(); return false;">
+        Term 3
+    </a>
+
+    <!-- ABOUT -->
+    <a href="#" onclick="showPage('about',this); closeDropdowns(); return false;">
+        About
+    </a>
+
+</nav>
+
+<!-- SIDEBAR AND CONTENT -->
+<div class="container">
+
+    <nav class="sidebar">
+        <h3>Sidebar</h3>
+
+        <ul>
+            <li>
+                <button onclick="showPage('performance',null,this)">
+                    Performance Standard
+                </button>
+            </li>
+
+            <li>
+                <button onclick="showPage('content',null,this)">
+                    Content Standard
+                </button>
+            </li>
+
+            <li>
+                <button onclick="showPage('competencies',null,this)">
+                    Learning Competencies
+                </button>
+            </li>
+
+            <li>
+                <button onclick="showPage('reference',null,this)">
+                    Reference
+                </button>
+            </li>
+        </ul>
+    </nav>
+
+    <!-- MAIN CONTENT -->
+    <main id="mainContent">
+
+        <h2>Welcome SDIHS!</h2>
+
+        <p>Welcome to Santo Domingo Integrated High School.</p>
+
+        <p>Explore our website to see our activities and learning materials.</p>
+
+    </main>
+
+</div>
+
+<!-- FOOTER -->
+<footer>
+    <p>© Our Learning Journey</p>
+</footer>
+
+<script>
+
+const pages = {
+
+home: `
+<h2>Welcome SDIHS!</h2>
+<p>Welcome to Santo Domingo Integrated High School.</p>
+<p>Explore our website to see our activities and learning materials.</p>
+`,
+
+activity1: `
+<h2>Term 1 - Activity 1</h2>
+<p>Our first activity for Term 1.</p>
+`,
+
+activity2: `
+<h2>Term 1 - Activity 2</h2>
+<p>Our second activity for Term 1.</p>
+`,
+
+term3: `
+<h2>Term 3</h2>
+<p>Coming Soon...</p>
+`,
+
+about: `
+<h2>About SDIHS</h2>
+<p>We are students of Santo Domingo Integrated High School. This website is part of our group performance task.</p>
+
+<h3>List of Members</h3>
+<ol>
+<li>Kizhle Ann Catalan</li>
+<li>Glaiza Jagonoy</li>
+</ol>
+`,
+
+performance: `
+<h2>Performance Standard</h2>
+<p>Students show what they have learned through different activities and tasks.</p>
+`,
+
+content: `
+<h2>Content Standard</h2>
+<p>Students understand the lessons and important topics discussed in class.</p>
+`,
+
+competencies: `
+<h2>Learning Competencies</h2>
+<p>Students develop their knowledge and skills through different learning activities.</p>
+`,
+
+reference: `
+<h2>References</h2>
+<ul>
+<li>Google Search</li>
+<li>Department of Education (DepEd)</li>
+<li><a href="https://lrmds.deped.gov.ph/" target="_blank">DepEd Learning Resource Portal</a></li>
+<li><a href="https://www.khanacademy.org/" target="_blank">Khan Academy</a></li>
+</ul>
+`
+
+};
+
+/* DROPDOWN */
+function toggleDropdown(button) {
+    const current = button.parentElement;
+
+    document.querySelectorAll(".dropdown").forEach(item => {
+        if (item !== current) {
+            item.classList.remove("open");
+        }
+    });
+
+    current.classList.toggle("open");
+}
+
+function closeDropdowns() {
+    document.querySelectorAll(".dropdown").forEach(item => {
+        item.classList.remove("open");
+    });
+}
+
+/* CHANGE CONTENT */
+function showPage(page, topLink, sideButton) {
+
+    document.getElementById("mainContent").innerHTML =
+        pages[page] || pages.home;
+
+    document.querySelectorAll(".topnav > a").forEach(link => {
+        link.classList.remove("active");
+    });
+
+    document.querySelectorAll(".sidebar button").forEach(button => {
+        button.classList.remove("active");
+    });
+
+    if (topLink) {
+        topLink.classList.add("active");
+    }
+
+    if (sideButton) {
+        sideButton.classList.add("active");
+    }
+}
+
+</script>
+
+</body>
+</html>
